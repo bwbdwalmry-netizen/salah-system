@@ -1,0 +1,6 @@
+{
+  "name": "سجلات وحسابات — دفتر الديون والمحاسبة",
+  "description": "تطبيق متكامل لإدارة الحسابات والديون والقيود اليومية والتقارير المالية بدعم العملات المتعددة والوضع النهاري والليلي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
